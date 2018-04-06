@@ -1,3 +1,23 @@
+#Struktur av programvare
+
+Hver enkel komponent får en egen fil der metoder, klasser og funksjoner for denne finnes.
+Disse kan så kalles opp i main.py
+lora_read(), lora_write() eller kanskje litt mer ordentlig med objekter lora.read(), lora.write() etc bør brukes. 
+
+main.py kjører en loop som henter inn data, filtrerer dette, pakker og sender dataene.
+main kjører kun så lenge som en eller annen pinne ligger høy/lav, slik at vi kan hoppe ut av loopen og debugge.
+
+## ANSI fargekoder av logger
+
+µP viser meldinger prioritert i hendhold til følgende fargekoder.
+
+debug = fet grå
+info = hvit
+warn = fet gul
+warning = fet gul
+error = rød
+critical = fet rød
+
 ## ESP32 Loboris
 
 Bygging på Windows og brenning av fastvare:
