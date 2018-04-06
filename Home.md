@@ -1,4 +1,4 @@
-##Struktur av programvare
+## Struktur av programvare
 
 Hver enkel komponent får en egen fil der metoder, klasser og funksjoner for denne finnes.
 Disse kan så kalles opp i main.py
