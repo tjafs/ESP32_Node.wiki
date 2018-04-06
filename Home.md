@@ -12,11 +12,9 @@ Pakk ut og start minigw32.exe
 cd MicroPython_ESP32_psRAM_LoBo/MicroPython_BUILD
 ./BUILD.sh menuconfig
 ./BUILD.sh all`
-
 Bruk flash script i firmware mappen eller
-
 `./BUILD.sh flash`
-`#Bruk Putty, Screen etc eller`
+#Bruk Putty, Screen etc eller
 `./BUILD.sh monitor`
 
 Dersom det oppstår feil så fungerer det stort sett å bare kjøre kommandoene på ny. Poenget med å kjøre flashing script et at den flasher mer enn en fil (bootloader etc).
