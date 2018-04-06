@@ -25,6 +25,8 @@ critical = fet rød
 
 ## ESP32 Loboris
 
+Det skal i prinsipper være helt mulig å bygge på Linux, men her blir det fort biblioteksversjonskrøll. Kanskje noen burde laget en flatpack eller liknende.  
+
 Bygging på Windows og brenning av fastvare:
 
 Last ned ferdig byggemiljø til windows fra [[https://dl.espressif.com/dl/esp32_win32_msys2_environment_and_toolchain-20180110.zip|her]]
