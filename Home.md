@@ -12,10 +12,15 @@ main kjører kun så lenge som en eller annen pinne ligger høy/lav, slik at vi 
 µP viser meldinger prioritert i hendhold til følgende fargekoder.
 
 debug = fet grå
+
 info = hvit
+
 warn = fet gul
+
 warning = fet gul
+
 error = rød
+
 critical = fet rød
 
 ## ESP32 Loboris
