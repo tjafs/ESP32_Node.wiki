@@ -8,10 +8,10 @@ Kopilering:
 
 Pakk ut og start minigw32.exe
 
-`git clone https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo.git
-cd MicroPython_ESP32_psRAM_LoBo/MicroPython_BUILD
-./BUILD.sh menuconfig
-./BUILD.sh all`
+`git clone https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo.git`
+`cd MicroPython_ESP32_psRAM_LoBo/MicroPython_BUILD`
+`./BUILD.sh menuconfig`
+`./BUILD.sh all`
 Bruk flash script i firmware mappen eller
 `./BUILD.sh flash`
 #Bruk Putty, Screen etc eller
